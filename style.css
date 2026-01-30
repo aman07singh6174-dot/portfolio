@@ -1,0 +1,70 @@
+body {
+    background-color: #0d1117;
+    color: #e6edf3;
+    font-family: 'Courier New', Courier, monospace;
+    display: flex;
+    justify-content: center;
+    margin: 0;
+    padding: 50px 0;
+}
+
+.tree-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.main-img {
+    width: 160px;
+    height: 160px;
+    border-radius: 50%;
+    border: 3px solid #58a6ff;
+    box-shadow: 0 0 15px #58a6ff;
+    transition: 0.5s;
+}
+
+.main-img:hover {
+    transform: rotate(5deg) scale(1.1);
+}
+
+.branch {
+    width: 2px;
+    height: 40px;
+    background-color: #58a6ff;
+}
+
+.node {
+    background: #161b22;
+    padding: 12px 25px;
+    border: 1px solid #30363d;
+    border-radius: 20px;
+    font-weight: bold;
+    color: #58a6ff;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.5);
+}
+
+.contact-card {
+    background: #21262d;
+    padding: 20px;
+    border-radius: 12px;
+    text-align: center;
+    margin-top: 10px;
+    border: 1px dashed #58a6ff;
+}
+
+.social-links {
+    margin-top: 30px;
+    display: flex;
+    gap: 25px;
+}
+
+.social-links a {
+    font-size: 35px;
+    color: #f0f6fc;
+    transition: 0.3s ease;
+}
+
+.social-links a:hover {
+    color: #58a6ff;
+    transform: translateY(-5px);
+}
